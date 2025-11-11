@@ -12,11 +12,11 @@ const model = openai('gpt-4o')
 
 async function main(){
 
-  await basicWeatherToolCall()
+  // await basicWeatherToolCall()
 
   // await multipleToolCalls()
 
-  // await generateResponseFromToolCalls()
+  await generateResponseFromToolCalls()
 }
 
 main()
@@ -83,7 +83,7 @@ async function multipleToolCalls(){
       }),
     },
     prompt: 'What is the weather in New York and what are the best attractions to visit?',
-   }); 
+   });
 
    //input params passed into the execute function
   for (const toolCall of result.toolCalls) {
